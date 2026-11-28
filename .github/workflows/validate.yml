@@ -20,6 +20,8 @@ jobs:
         run: node tools/ci/secret-scan.mjs
       - name: Public subset gates
         run: node tools/ci/subset-gates.mjs
+      - name: sys.exec mode regression tests
+        run: node --test tools/ci/sys-exec.test.mjs
       - name: Plugin manifest validation
         run: |
           npm install --prefix tools/ci --no-audit --no-fund
