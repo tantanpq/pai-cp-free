@@ -145,7 +145,7 @@ entries remain unchanged.
 | `core/chatgpt-cp/config.mjs` | `2f7fb4ffeb88064a7c07c72ddfb05f2119b647164758d68f352135573359aebd` |
 | `core/github-cp/config.mjs` | `2f68264e6383ff6acf9de29c997a5bd38ba4cde6807c59ea21918e2e0b838cd6` |
 | `core/grok-cp/config.mjs` | `8114ef4825268c57e7c3466f53e0d735d050b0fd6722df11471adb5dd102a6cc` |
-| `core/home-cp/config.mjs` | `5c10bc60c7b436b3282122508334b43136424af5440436c002bbbd5bf3c61c1b` |
+| `core/home-cp/config.mjs` | `cd214ca20b157ffa641ff338393796a597636c39dba26b2e5e30be5556c0f1ff` |
 | `core/msi-cp/config.mjs` | `044b0072869512087c95ff1e9387ec52e667f03aaaa1b8635ad14d2595644c42` |
 | `core/rea-cp/config.mjs` | `42d391460eee556c514f4c6f37f65f766e3f77123c2093ff088f3d276dd26c8c` |
 | `core/suno-cp/config.mjs` | `4cc1dda532f3aea2ef381d434335b4c9b3c4ceefc30df43ce20a1ed46b18bd8f` |
